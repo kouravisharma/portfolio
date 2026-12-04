@@ -298,3 +298,761 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+/* ===== SECTION GENERAL STYLING ===== */
+
+.section {
+    padding: 80px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #6676a8;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: #252b3a;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 16px;
+}
+
+
+/* ===== EDUCATION CARDS ===== */
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.education-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #e7eaf2;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.card-tag {
+    display: inline-block;
+    background: #edf1ff;
+    color: #5268a5;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.education-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #252b3a;
+}
+
+.education-card h4 {
+    color: #5268a5;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.education-date {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.course-list {
+    padding-left: 20px;
+    line-height: 2;
+    color: #666;
+}
+
+
+/* ===== SKILLS CARDS ===== */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid #e7eaf2;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    border-color: #aab9ed;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.skill-card h3 {
+    color: #252b3a;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.skill-card p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    background: #edf1ff;
+    color: #465d9b;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* ===== PROJECT CARDS ===== */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #e7eaf2;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+}
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.project-number {
+    color: #5268a5;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.project-type {
+    background: #edf1ff;
+    color: #5268a5;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.project-card h3 {
+    color: #252b3a;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.project-card h4 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.project-card ul {
+    padding-left: 20px;
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.project-card .skill-tags {
+    margin-bottom: 22px;
+}
+
+.project-link {
+    display: inline-block;
+    color: #5268a5;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    color: #263e80;
+    letter-spacing: 1px;
+}
+
+.project-status {
+    display: inline-block;
+    color: #5268a5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 900px) {
+
+    .education-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-card,
+    .skill-card,
+    .project-card {
+        padding: 22px;
+    }
+
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.contact-intro {
+    max-width: 650px;
+    margin: 15px auto 0;
+    color: #666;
+    font-size: 16px;
+}
+
+
+/* CONTACT CARDS */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.contact-card {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    border: 1px solid #e7eaf2;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(108, 74, 182, 0.13);
+}
+
+.contact-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: #2d2d2d;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.contact-card a {
+    display: inline-block;
+    color: #6c4ab6;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-card a:hover {
+    color: #55369b;
+    letter-spacing: 0.5px;
+}
+
+
+/* CLOSING MESSAGE */
+
+.contact-message {
+    background-color: #eee8fa;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 45px;
+}
+
+.contact-message h3 {
+    color: #49336d;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.contact-message p {
+    color: #665b75;
+}
+
+
+/* CONTACT RESPONSIVENESS */
+
+@media (max-width: 900px) {
+    .contact-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 25px;
+    }
+
+    .contact-message {
+        padding: 25px;
+    }
+}
+
+/* =====================================
+   MINIMAL LUXURY THEME
+   WARM BEIGE + BROWN + LAVENDER
+===================================== */
+
+:root {
+    --bg-main: #F4F0E9;
+    --bg-card: #FFFFFF;
+    --bg-soft: #EAE2D7;
+    --text-main: #302B26;
+    --text-muted: #756B60;
+    --accent: #9276A8;
+    --accent-dark: #705681;
+    --border-color: #E4DCD1;
+    --footer-bg: #302B26;
+}
+
+
+/* =========================
+   MAIN WEBSITE
+========================= */
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+section {
+    background-color: var(--bg-main);
+}
+
+section h2 {
+    color: var(--text-main);
+}
+
+.section-heading h2 {
+    color: var(--text-main);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.section-subtitle {
+    color: var(--accent-dark);
+    letter-spacing: 3px;
+}
+
+
+/* =========================
+   HEADER & NAVIGATION
+========================= */
+
+header {
+    background-color: rgba(250, 247, 241, 0.96);
+    box-shadow: 0 3px 15px rgba(48, 43, 38, 0.06);
+    border-bottom: 1px solid var(--border-color);
+}
+
+nav h2 {
+    color: var(--accent-dark);
+    letter-spacing: 1px;
+}
+
+nav ul li a {
+    color: var(--text-main);
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--accent);
+}
+
+
+/* =========================
+   HOME SECTION
+========================= */
+
+#home {
+    background-color: var(--bg-main);
+}
+
+.home-text h1 {
+    color: var(--text-main);
+    letter-spacing: -1px;
+}
+
+.home-text h2,
+.greeting {
+    color: var(--accent-dark);
+}
+
+.intro {
+    color: var(--text-muted);
+}
+
+.home-image img {
+    border: 8px solid #E7DDED;
+    box-shadow: 0 12px 35px rgba(112, 86, 129, 0.12);
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.primary-btn {
+    background-color: var(--accent-dark);
+    color: #ffffff;
+    border: 1px solid var(--accent-dark);
+}
+
+.primary-btn:hover {
+    background-color: #594369;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 1px solid var(--accent-dark);
+    color: var(--accent-dark);
+}
+
+.secondary-btn:hover {
+    background-color: var(--accent-dark);
+    color: #ffffff;
+}
+
+
+/* =========================
+   CAREER OBJECTIVE
+========================= */
+
+.career-objective {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 25px rgba(48, 43, 38, 0.05);
+    border-radius: 18px;
+}
+
+.career-objective h2 {
+    color: var(--accent-dark);
+}
+
+.career-objective p {
+    color: var(--text-muted);
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+    background-color: var(--bg-main);
+}
+
+.about-intro,
+.about-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(48, 43, 38, 0.04);
+}
+
+.about-intro h3,
+.about-card h3 {
+    color: var(--accent-dark);
+}
+
+.about-intro p,
+.about-card li {
+    color: var(--text-muted);
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(112, 86, 129, 0.12);
+}
+
+
+/* =========================
+   EDUCATION CARDS
+========================= */
+
+.education-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 6px 22px rgba(48, 43, 38, 0.05);
+}
+
+.education-card h3 {
+    color: var(--text-main);
+}
+
+.education-card h4 {
+    color: var(--accent-dark);
+}
+
+.education-card p,
+.course-list {
+    color: var(--text-muted);
+}
+
+.card-tag {
+    background-color: #F0EAF3;
+    color: var(--accent-dark);
+}
+
+.education-card:hover {
+    border-color: #CDBBD7;
+    box-shadow: 0 12px 28px rgba(112, 86, 129, 0.12);
+}
+
+
+/* =========================
+   SKILLS CARDS
+========================= */
+
+.skill-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+}
+
+.skill-card h3 {
+    color: var(--text-main);
+}
+
+.skill-card p {
+    color: var(--text-muted);
+}
+
+.skill-tags span {
+    background-color: #F0EAF3;
+    color: var(--accent-dark);
+    border: 1px solid #E6D9ED;
+}
+
+.skill-card:hover {
+    border-color: #CDBBD7;
+}
+
+
+/* =========================
+   PROJECT CARDS
+========================= */
+
+.project-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 6px 22px rgba(48, 43, 38, 0.05);
+}
+
+.project-card h3 {
+    color: var(--text-main);
+}
+
+.project-card h4 {
+    color: var(--accent-dark);
+}
+
+.project-card p,
+.project-card ul {
+    color: var(--text-muted);
+}
+
+.project-number {
+    color: var(--accent-dark);
+}
+
+.project-type {
+    background-color: #F0EAF3;
+    color: var(--accent-dark);
+}
+
+.project-link {
+    color: var(--accent-dark);
+}
+
+.project-card:hover {
+    border-color: #CDBBD7;
+    box-shadow: 0 14px 30px rgba(112, 86, 129, 0.12);
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    background-color: var(--bg-main);
+}
+
+.contact-intro {
+    color: var(--text-muted);
+}
+
+.contact-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 6px 22px rgba(48, 43, 38, 0.05);
+}
+
+.contact-card h3 {
+    color: var(--text-main);
+}
+
+.contact-card p {
+    color: var(--text-muted);
+}
+
+.contact-card a {
+    color: var(--accent-dark);
+}
+
+.contact-card:hover {
+    border-color: #CDBBD7;
+    box-shadow: 0 12px 28px rgba(112, 86, 129, 0.12);
+}
+
+.contact-message {
+    background-color: #EAE2D7;
+}
+
+.contact-message h3 {
+    color: var(--text-main);
+}
+
+.contact-message p {
+    color: var(--text-muted);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: var(--footer-bg);
+    color: #F4F0E9;
+    padding: 25px;
+    letter-spacing: 0.3px;
+}
+
+
+/* =========================
+   GLOBAL ANIMATIONS
+========================= */
+
+.education-card,
+.skill-card,
+.project-card,
+.contact-card,
+.about-card,
+.about-intro {
+    transition: all 0.3s ease;
+}
+
+
+/* =========================
+   SELECTION COLOUR
+========================= */
+
+::selection {
+    background-color: #DCCCE6;
+    color: #302B26;
+}
